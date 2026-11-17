@@ -26,7 +26,7 @@ Diferente do ambiente de programação por blocos tradicional, o uso de Python d
 ├── forca.py                  # Diagnóstico e telemetria de carga/torque nos motores em tempo real
 ├── test.py                   # Rotinas de bancada para validação de motores e sensores
 ├── wasd.py                   # Controle manual via Hub para calibrações rápidas na mesa
-└── v1/ a v22/                # Pastas de histórico de evolução da temporada (evidências para os juízes)
+└── v1/ a v31/                # Pastas de histórico de evolução da temporada (evidências para os juízes)
 ```
 
 ### Detalhamento dos Módulos:
@@ -37,7 +37,7 @@ Diferente do ambiente de programação por blocos tradicional, o uso de Python d
 * **`m1.py` a `m7.py`:** Implementação isolada de cada missão/saída da equipe, com trajetórias, velocidades e ângulos parametrizados.
 * **`forca.py`:** Ferramenta de bancada para medir o torque exercido pelos motores nos mecanismos, auxiliando no projeto mecânico das garras.
 * **`test.py` & `wasd.py`:** Utilitários para bancada e testes manuais de alinhamento de sensores, atuadores e calibração de ângulo de largada.
-* **`v1/` a `v22/`:** Registros das 22 versões iterativas desenvolvidas durante a temporada, servindo de evidência comprobatória do processo de engenharia para a avaliação de Robot Design.
+* **`v1/` a `v31/`:** Registros das 31 versões iterativas desenvolvidas durante a temporada, servindo de evidência comprobatória do processo de engenharia para a avaliação de Robot Design.
 
 ---
 
@@ -63,7 +63,7 @@ Isso permite que os programadores testem e refinem uma única missão diretament
 
 Para demonstrar o ciclo de engenharia (Planejar ➔ Construir ➔ Testar ➔ Melhorar), o repositório mantém:
 1. **Código Atual Ativo (Raiz):** Pronto para execução direta no robô.
-2. **Pastas Datadas (`v1/` a `v22/`):** Evidência física de cada iteração, documentando desde os primeiros protótipos de 2 saídas em setembro até a arquitetura final de 7 saídas em novembro.
+2. **Pastas Datadas (`v1/` a `v31/`):** Evidência física de cada iteração, documentando desde os primeiros protótipos de 2 saídas em setembro até a arquitetura final de saídas otimizadas em novembro.
 3. **Histórico do Git e Tags:** Linha do tempo auditável de cada ajuste com tags nos marcos principais (`v12-outubro`, `v22-oficial-novembro`).
 
 ---
@@ -98,7 +98,12 @@ git push --tags
 
 ## 📜 Histórico Consolidado da Temporada
 
-- **v22 (06/Nov/2026) - Tag `v22-oficial-novembro`:** Versão atual na raiz com 7 saídas, telemetria de bateria, slots otimizado e rotinas completas de missões.
+- **v31 (17/Nov/2026 - 11h) & v30 (17/Nov/2026 - 10h):** Refinamento da saída `S5.py` (ajuste angular para 32° relativo, curva de saída com raio de 180 cm a -45° e 4 ciclos de acoplamento linear repetido com recuo de garra A a -3600°).
+- **v29 (16/Nov/2026):** Otimização da curvatura de aproximação na `S5` com arco de precisão (raio -510.55 cm a 6.42°) e estabilização de tração.
+- **v28 (13/Nov/2026 - 15h), v27 (13/Nov/2026 - 14h) & v26 (13/Nov/2026 - 13h):** Testes de aceleração na `S2` (impulso direto a 800 mm/s) e `S3` (avanço de 70 cm), integração de `checar_bateria()` nas rotinas e exploração do módulo auxiliar `S1S.py`.
+- **v25 (11/Nov/2026) & v24 (10/Nov/2026):** Transição arquitetural para a nomenclatura oficial por saídas (`S1.py` a `S6.py`), inclusão da rotina de segurança `soltar_motores()` (desativação do PID de posição e coast completo dos motores ao final de cada slot ou interrupção) e adição do Slot "0" no menu do Hub.
+- **v23 (09/Nov/2026):** Consolidação da arquitetura de 7 missões com telemetria avançada de bateria e rotinas de alinhamento passivo.
+- **v22 (06/Nov/2026) - Tag `v22-oficial-novembro`:** Versão estável com 7 saídas, telemetria de bateria, slots otimizado e rotinas completas de missões.
 - **v21 (05/Nov/2026):** Adição da missão `m7.py` e consolidação de 7 rotinas independentes.
 - **v20 (04/Nov/2026 - Tarde):** Refinamento de precisão nas missões `m1`, `m3`, `m6` e `saida7`.
 - **v19 (04/Nov/2026 - Manhã):** Criação da estratégia `saida7.py` com curvas contínuas em arco.
