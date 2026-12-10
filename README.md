@@ -26,7 +26,7 @@ Diferente do ambiente de programação por blocos tradicional, o uso de Python d
 ├── forca.py                  # Diagnóstico e telemetria de carga/torque nos motores em tempo real
 ├── test.py                   # Rotinas de bancada para validação de motores e sensores
 ├── wasd.py                   # Controle manual via Hub para calibrações rápidas na mesa
-└── v01/ a v37/               # Pastas de histórico de evolução da temporada (evidências para os juízes)
+└── v01/ a v40/               # Pastas de histórico de evolução da temporada (evidências para os juízes)
 ```
 
 ### Detalhamento dos Módulos:
@@ -37,7 +37,7 @@ Diferente do ambiente de programação por blocos tradicional, o uso de Python d
 * **`m1.py` a `m7.py`:** Implementação isolada de cada missão/saída da equipe, com trajetórias, velocidades e ângulos parametrizados.
 * **`forca.py`:** Ferramenta de bancada para medir o torque exercido pelos motores nos mecanismos, auxiliando no projeto mecânico das garras.
 * **`test.py` & `wasd.py`:** Utilitários para bancada e testes manuais de alinhamento de sensores, atuadores e calibração de ângulo de largada.
-* **`v01/` a `v37/`:** Registros das 37 versões iterativas desenvolvidas durante a temporada, ordenadas cronologicamente para avaliação dos juízes de Robot Design.
+* **`v01/` a `v40/`:** Registros das 40 versões iterativas desenvolvidas durante a temporada, ordenadas cronologicamente para avaliação dos juízes de Robot Design.
 
 ---
 
@@ -63,7 +63,7 @@ Isso permite que os programadores testem e refinem uma única missão diretament
 
 Para demonstrar o ciclo de engenharia (Planejar ➔ Construir ➔ Testar ➔ Melhorar), o repositório mantém:
 1. **Código Atual Ativo (Raiz):** Pronto para execução direta no robô.
-2. **Pastas Datadas (`v01/` a `v37/`):** Evidência física de cada iteração, ordenadas em ordem cronológica crescente de setembro a novembro.
+2. **Pastas Datadas (`v01/` a `v40/`):** Evidência física de cada iteração, ordenadas em ordem cronológica crescente de setembro a dezembro.
 3. **Histórico do Git e Tags:** Linha do tempo auditável de cada ajuste com tags nos marcos principais (`v12-outubro`, `v22-oficial-novembro`).
 
 ---
@@ -115,3 +115,5 @@ git push --tags
 - **v33 (23/Nov/2026) & v34 (24/Nov/2026):** Refinamentos contínuos nas rotinas de saída `S1.py` a `S7.py`.
 - **v35 (26/Nov/2026):** Adição do módulo auxiliar `ST.py` e atualizações em `base.py`, `S1.py`, `S4.py`, `S5.py` e `S7.py`.
 - **v36 (27/Nov/2026 - 07h) & v37 (27/Nov/2026 - 09h):** Ajustes finos finais em `S1.py`, `S5.py` e `slots.py`.
+- **v38 (27/Nov/2026 - 10h):** Atualizações na estrutura da `S7.py` e ajustes no núcleo `base.py`.
+- **v39 (09/Dez/2026 - 07h) & v40 (09/Dez/2026 - 10h):** Refinamentos em `S1.py`, `S5.py` e `base.py`.
