@@ -12,20 +12,12 @@ motor_esq = Motor(Port.E, Direction.COUNTERCLOCKWISE)  # Motor esquerdo na porta
 motor_dir = Motor(Port.D)  # Motor direito na porta D com rotação normal
 drive = DriveBase(motor_esq, motor_dir, wheel_diameter=58.1, axle_track=110)  # Configura a base de tração do robô
 
-# Inicialização independente dos motores auxiliares das garras
-try:
-    garra_a = Motor(Port.A)
-    print("[OK] Garra A detectada na Porta A.")
-except Exception as e:
-    garra_a = None
-    print(f"[AVISO] Garra A não conectada na Porta A: {e}")
-
-try:
-    garra_b = Motor(Port.B)
-    print("[OK] Garra B detectada na Porta B.")
-except Exception as e:
-    garra_b = None
-    print(f"[AVISO] Garra B não conectada na Porta B: {e}")
+try:  # Tenta inicializar os motores adicionais das garras
+    garra_a = Motor(Port.A)  # Inicializa a garra A na porta A
+    garra_b = Motor(Port.B)  # Inicializa a garra B na porta B
+except:  # Se não encontrar as garras
+    garra_a = None  # Garra A fica desativada
+    garra_b = None  # Garra B fica desativada
 
 hub.light.on(Color.GREEN)  # Luz verde no Hub indicando modo teleoperado ativo
 
@@ -89,7 +81,7 @@ while True:  # Ciclo principal de escuta do teclado
             print("\nControle encerrado.")  # Imprime mensagem de encerramento
             break  # Sai do ciclo principal
 
-    # Sistema Auto-Stop: se o robô está andando e não recebe novas teclas há mais de 250ms, para automaticamente
+    # Sistema Auto-Stop: se o robô está andando e não recebe novas teclas há mais de 250ms, pjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjara automaticamente
     if em_movimento and relogio.time() > TIMEOUT_MS:  # Se passou do tempo limite sem sinal de tecla
         drive.stop()  # Trava o movimento da base de tração
         em_movimento = False  # Marca o estado como parado
