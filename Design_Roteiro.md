@@ -42,8 +42,8 @@
 ## Iteração & Evidências
 
 - **Registro de rounds** – planilhas de pontuação e logs de execução armazenados no repositório.
-- **Versionamento** – usamos GitHub para registrar cada melhoria. As pastas `v1` a `v22` foram mantidas como **evidência histórica** para os juízes, atendendo à exigência de rastreabilidade.
-- **Commit pequeno e frequente** – após a limpeza, adotamos commits curtos que descrevem claramente a mudança (ex.: *"docs(design): add full Design do Robô – Roteiro"*).
+- **Versionamento** – usamos GitHub para registrar cada melhoria. As pastas `v01` a `v41` foram mantidas como **evidência histórica** para os juízes, atendendo à exigência de rastreabilidade.
+- **Commit pequeno e frequente** – adotamos commits curtos que descrevem claramente a mudança (ex.: *"docs(design): add full Design do Robô – Roteiro"*), mantendo a raiz sincronizada com a versão oficial das saídas (`S1.py` a `S6.py`).
 
 ---
 
