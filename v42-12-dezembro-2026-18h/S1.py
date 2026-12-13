@@ -5,29 +5,29 @@ def run():  # Função principal de execução da missão 7
     checar_bateria()
     andar(-43, velocidade=700, aceleracao=500)
     girar_relativo(6, velocidade=300)  # Gira 5 graus para a direita (relativo), velocidade=1000)
-    mover_garra_a(-1200, velocidade=900) # esperar=False)  # Mover garra A -1500 graus, velocidade=1000
+    mover_garra_a(-1300, velocidade=1000) # esperar=False)  # Mover garra A -1500 graus, velocidade=1000
     girar_relativo(-8, velocidade=100)  # Gira 5 graus para a esquerda (relativo), velocidade=1000
-    mover_garra_a(-200, velocidade=1000, esperar=False)
+    mover_garra_a(-500, velocidade=1000, esperar=False)
     andar(-20, velocidade=500, aceleracao=350)  # Anda 30 cm para trás, velocidade=700, aceleração=500
-    girar_relativo(80, velocidade=100)  # Gira 74 graus para a direita (relativo), velocidade=100
+    girar_relativo(76, velocidade=100)  # Gira 74 graus para a direita (relativo), velocidade=100
     andar(-38, velocidade=600, aceleracao=450)  # Anda 35 cm para trás, velocidade=700, aceleração=500
     girar_relativo(24, velocidade=500)  # Formigas
-    andar(-27, velocidade=90, aceleracao=50)  # Anda 24 cm para trás, velocidade=300, aceleração=100
-    andar(15, velocidade=300, aceleracao=400)  # Anda 15 cm para frente, velocidade=400, aceleração=300
-    girar_relativo(48, velocidade=300)
-    andar(-46, velocidade=800, aceleracao=700)
-    andar(5, velocidade=1000)
+    andar(-20, velocidade=150, aceleracao=50)  # Anda 24 cm para trás, velocidade=300, aceleração=100
+    andar(14, velocidade=300, aceleracao=400)  # Anda 15 cm para frente, velocidade=400, aceleração=300
+    girar_relativo(50, velocidade=300)
+    andar(-48.5, velocidade=800, aceleracao=700)
+    andar(2, velocidade=1000)
     girar_relativo(129, velocidade=100)
-    andar(20, velocidade=700)
-    mover_garra_b(2000, velocidade=1000, aceleracao=1000, esperar=False)
-    andar(-6, velocidade=17)
-    girar_relativo(35, velocidade=1000)
+    andar(19, velocidade=700)
+    mover_garra_b(2200, velocidade=1000, aceleracao=1000, esperar=False)
+    andar(-5, velocidade=17)
+    girar_relativo(35, velocidade=300)
     mover_garra_b(-2000, velocidade=2000, aceleracao=1000, esperar=False)
-    girar_relativo(-35, velocidade=1000)
-    andar(-21.5, velocidade=1000)
-    girar_relativo(-56.7, velocidade=1000)
-    andar(25, velocidade=1000)
-    andar(-20, velocidade=567)
+    girar_relativo(-35, velocidade=300)
+    andar(-26, velocidade=1000)
+    girar_relativo(-45, velocidade=300)
+    andar(24, velocidade=1000)
+    andar(-16, velocidade=567)
     andar(6.5, velocidade=1000, aceleracao=1000)
     andar(-80, velocidade=1000, aceleracao=1000)
 
